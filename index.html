@@ -10,7 +10,7 @@
   <body class="privacy-page">
     <main class="privacy-main">
       <h1>Kebijakan Privasi Veyra AI</h1>
-      <p class="privacy-meta">Terakhir diperbarui: 25 November 2026</p>
+      <p class="privacy-meta">Terakhir diperbarui: 29 November 2026</p>
       <p>Kebijakan ini berlaku untuk aplikasi Android <strong>Veyra AI</strong> (nama paket <strong>com.veyra.ai</strong>). Aplikasi ini gratis. Pengembangnya adalah pemilik akun GitHub <a href="https://github.com/KANZAPRO71">KANZAPRO71</a>. Veyra AI tidak menyediakan akun pengguna sendiri.</p>
 
       <h2>Data yang diproses</h2>
@@ -21,21 +21,21 @@
         <li><strong>Teks percakapan.</strong> Ucapan yang dikenali dan balasan sesi dikirim sebagai bagian dari sesi langsung.</li>
         <li><strong>Kunci Gemini.</strong> Kunci API yang Anda simpan di Pengaturan disimpan secara terenkripsi di perangkat ini (<code>EncryptedSharedPreferences</code>).</li>
         <li><strong>Preferensi &amp; data di perangkat.</strong> Bahasa, suara, frasa tersimpan, anggaran perjalanan, itinerary, dokumen Travel Vault, dan riwayat percakapan disimpan di penyimpanan lokal perangkat.</li>
-        <li><strong>Analitik instalasi anonim.</strong> Pada build rilis produksi Android, aplikasi mencatat penghitung instalasi agregat secara anonim (menggunakan hash satu arah SHA-256 non-personal) melalui Firebase untuk mengetahui jumlah unduhan aplikasi. Tidak ada nama, email, lokasi, atau isi percakapan yang dikirim ke analitik.</li>
+        <li><strong>Analitik aplikasi &amp; ID perangkat (Firebase).</strong> Aplikasi menggunakan <strong>Google Analytics for Firebase</strong> (termasuk ID Iklan Android / <code>AD_ID</code> dan pengenal instans aplikasi khusus untuk tujuan analitik penggunaan serta stabilitas, bukan untuk iklan bertarget) serta penghitung instalasi agregat anonim (hash satu arah SHA-256 non-personal dari <code>ANDROID_ID</code>) melalui Firebase Realtime Database. Tidak ada nama, email, lokasi GPS, foto, atau isi percakapan yang dikirim ke analitik.</li>
       </ul>
 
       <h2>Cara data digunakan</h2>
-      <p>Suara, teks, gambar, dan lokasi GPS dipakai hanya untuk menjalankan fitur yang Anda buka: terjemahan langsung di Live Talk, percakapan di Companion, jawaban singkat di Whisper, rekomendasi sekitar di Spots, pemindaian struk/makanan, serta perencanaan perjalanan di Trip. Kunci Gemini dipakai agar perangkat Anda dapat tersambung langsung ke layanan Google Gemini.</p>
+      <p>Suara, teks, gambar, dan lokasi GPS dipakai hanya untuk menjalankan fitur yang Anda buka: terjemahan langsung di Live Talk, percakapan di Companion, jawaban singkat di Whisper, rekomendasi sekitar di Spots, pemindaian struk/makanan, serta perencanaan perjalanan di Trip. Kunci Gemini dipakai agar perangkat Anda dapat tersambung langsung ke layanan Google Gemini. Data analitik Firebase dipakai semata-mata untuk memahami jumlah instalasi, keandalan, dan penggunaan fitur aplikasi secara agregat.</p>
 
       <h2>Dengan siapa data dibagikan</h2>
-      <p>Selama sesi aktif, audio, teks, atau gambar yang Anda pindai dikirim dari perangkat Anda ke <strong>Google Gemini API</strong> (<a href="https://generativelanguage.googleapis.com">generativelanguage.googleapis.com</a>). Koordinat GPS untuk pencocokan nama kota &amp; peta dapat diakses ke layanan geokode/peta (OpenStreetMap Nominatim/Overpass, BigDataCloud, atau Google Places bila diaktifkan), kurs mata uang ke Frankfurter API, serta prakiraan cuaca kota tujuan ke Open-Meteo API. Pemrosesan layanan Google tunduk pada <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a> dan <a href="https://ai.google.dev/gemini-api/terms">ketentuan Gemini API</a>.</p>
+      <p>Selama sesi aktif, audio, teks, atau gambar yang Anda pindai dikirim dari perangkat Anda ke <strong>Google Gemini API</strong> (<a href="https://generativelanguage.googleapis.com">generativelanguage.googleapis.com</a>). Koordinat GPS untuk pencocokan nama kota &amp; peta dapat diakses ke layanan geokode/peta (OpenStreetMap Nominatim/Overpass, BigDataCloud, atau Google Places bila diaktifkan), kurs mata uang ke Frankfurter API, serta prakiraan cuaca kota tujuan ke Open-Meteo API. Data analitik dan penghitung instalasi agregat diproses oleh <strong>Google Firebase</strong>. Pemrosesan layanan Google tunduk pada <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a> dan <a href="https://ai.google.dev/gemini-api/terms">ketentuan Gemini API</a>.</p>
       <p>Veyra AI tidak menjual data Anda dan tidak membagikan percakapan pribadi Anda kepada pihak lain.</p>
 
       <h2>Penyimpanan dan penghapusan</h2>
       <p>Kunci API, preferensi, frasa, catatan dompet, tiket Travel Vault, itinerary, dan riwayat tetap di perangkat Anda. Anda dapat menghapus semuanya kapan saja dengan membersihkan data aplikasi di setelan Android, atau dengan menghapus instalasi aplikasi.</p>
 
       <h2>Izin perangkat</h2>
-      <p>Aplikasi meminta izin <strong>kamera</strong> (memindai teks, menu, struk, dan tiket), <strong>mikrofon</strong> (sesi suara langsung), <strong>lokasi GPS</strong> (radar Spots &amp; konteks lokasi Companion), dan <strong>internet</strong> (koneksi layanan AI, kurs mata uang, dan peta). Izin sensitif hanya aktif saat Anda menggunakan fitur terkait.</p>
+      <p>Aplikasi meminta izin <strong>kamera</strong> (memindai teks, menu, struk, dan tiket), <strong>mikrofon</strong> (sesi suara langsung), <strong>lokasi GPS</strong> (radar Spots &amp; konteks lokasi Companion), <strong>internet</strong> (koneksi layanan AI, kurs mata uang, peta, dan Firebase Analytics), serta <strong>ID Iklan (<code>AD_ID</code>)</strong> khusus untuk pengukuran analitik Firebase.</p>
 
       <h2>Anak-anak</h2>
       <p>Aplikasi ini tidak ditujukan untuk anak-anak di bawah 13 tahun, dan tidak dengan sengaja mengumpulkan data pribadi dari anak-anak.</p>
@@ -45,7 +45,7 @@
 
       <h2>English</h2>
       <p>Veyra AI (package <strong>com.veyra.ai</strong>) is a free Android app published by the owner of the GitHub account KANZAPRO71. The app has no Veyra user account.</p>
-      <p>When you start a live session, microphone audio, text, or scanned images (camera translation, food menu, receipts, or travel tickets) are sent from your device to the Google Gemini API. Device GPS location (<code>ACCESS_FINE_LOCATION</code>) is used exclusively to discover nearby places in Spots, fill your current city in Trip, and answer location queries in Companion; coordinates may be sent to mapping/geocoding services (OpenStreetMap/BigDataCloud or optional Google Places) strictly to resolve place names and nearby POIs. On production Android release builds, an anonymized one-way hashed install counter is sent to Firebase solely to track aggregate app downloads with zero personal data. Your API key (stored via Android EncryptedSharedPreferences), preferences, saved phrases, budget ledger, itineraries, Travel Vault documents, and history remain locally on your device. Veyra does not sell your data.</p>
+      <p>When you start a live session, microphone audio, text, or scanned images (camera translation, food menu, receipts, or travel tickets) are sent from your device to the Google Gemini API. Device GPS location (<code>ACCESS_FINE_LOCATION</code>) is used exclusively to discover nearby places in Spots, fill your current city in Trip, and answer location queries in Companion; coordinates may be sent to mapping/geocoding services (OpenStreetMap/BigDataCloud or optional Google Places) strictly to resolve place names and nearby POIs. The app uses <strong>Google Analytics for Firebase</strong> (including the Android Advertising ID / <code>AD_ID</code> and app-instance identifiers solely for aggregate usage analytics and stability, not targeted advertising) together with an anonymized one-way SHA-256 install counter in Firebase Realtime Database, with zero personal data, photos, GPS coordinates, or conversation content sent to analytics. Your API key (stored via Android EncryptedSharedPreferences), preferences, saved phrases, budget ledger, itineraries, Travel Vault documents, and history remain locally on your device. Veyra does not sell your data.</p>
       <p>You can remove all on-device data by clearing the app's storage or uninstalling it. The app is not directed at children under 13. Privacy questions: <a href="https://github.com/KANZAPRO71/veyra-ai-privacy/issues">GitHub Issues</a>.</p>
     </main>
   </body>
